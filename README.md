@@ -50,7 +50,7 @@ AI-based Resource Allocation for Emergency Security Planning/
 
 1. **Clone or download the project:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/sudha-1290/AI-based-Resource-Allocation-for-Emergency-Security-Planning
    cd "AI-based Resource Allocation for Emergency Security Planning"
    ```
 
