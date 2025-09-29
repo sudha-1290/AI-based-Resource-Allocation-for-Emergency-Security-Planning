@@ -1,0 +1,41 @@
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine Learning and Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+scikit-learn>=1.3.0
+
+# Optimization Libraries
+ortools>=9.5.0
+pulp>=2.7.0
+
+# Graph Processing
+networkx>=3.0
+
+# Web Dashboard
+streamlit>=1.28.0
+plotly>=5.15.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utility Libraries
+tqdm>=4.65.0
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# Optional: Enhanced Features
+# tensorflow>=2.13.0  # Alternative to PyTorch
+# dash>=2.14.0        # Alternative to Streamlit
+# folium>=0.14.0      # For enhanced mapping
+# geopandas>=0.13.0   # For geospatial operations
+
+# Development and Testing (Optional)
+# pytest>=7.4.0
+# pytest-cov>=4.1.0
+# black>=23.0.0
+# flake8>=6.0.0
